@@ -1,0 +1,49 @@
+[tool.poetry]
+package-mode = false
+
+[project]
+name = "pricing-engine"
+version = "0.1.0"
+description = "Profit optimization engine for D2C pricing with elasticity, forecasting, and strategic competitor simulation."
+readme = "README.md"
+requires-python = ">=3.11,<4.0"
+dynamic = ["dependencies"]
+authors = [
+    { name = "Pricing Team", email = "team@example.com" },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+fastapi = ">=0.115.0"
+uvicorn = { version = ">=0.30.0", extras = ["standard"] }
+sqlalchemy = { version = ">=2.0.0", extras = ["asyncio"] }
+asyncpg = ">=0.29.0"
+psycopg = { version = ">=3.1.0", extras = ["binary"] }
+aiosqlite = ">=0.20.0"
+pydantic = ">=2.0.0"
+pydantic-settings = ">=2.0.0"
+numpy = ">=1.26.0"
+pandas = ">=2.2.0"
+statsmodels = ">=0.14.0"
+scipy = ">=1.13.0"
+xgboost = ">=2.1.0"
+scikit-learn = ">=1.5.0"
+shap = ">=0.46.0"
+matplotlib = ">=3.9.0"
+requests = ">=2.32.0"
+streamlit = ">=1.37.0"
+python-dotenv = ">=1.0.0"
+reportlab = ">=4.2.0"
+pdfplumber = ">=0.11.0"
+pypdf = ">=4.3.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.0.0"
+pytest-asyncio = ">=0.23.0"
+ruff = ">=0.4.0"
+mypy = ">=1.10.0"
+black = ">=24.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
